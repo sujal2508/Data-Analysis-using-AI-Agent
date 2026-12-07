@@ -70,6 +70,6 @@ Project Files
 Security Note
 
 This repository does not contain the actual API keys or OAuth credential secrets. Users must configure their own credentials in n8n.
-Author
 
+Author
 Sujal Lohote
